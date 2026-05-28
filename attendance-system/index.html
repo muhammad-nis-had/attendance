@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Attendance Management System</h1>
+
+        <input type="text" id="studentName" placeholder="Enter Student Name">
+
+        <br><br>
+
+        <button onclick="markAttendance('Present')">
+            Present
+        </button>
+
+        <button onclick="markAttendance('Absent')">
+            Absent
+        </button>
+
+        <br><br>
+
+        <ul id="attendanceList"></ul>
+
+    </div>
+
+    <!-- Firebase SDK -->
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+
+    <script>
+
+        const firebaseConfig = {
+
+            apiKey: "AIzaSyA4aoYZzxzyM9iJM2yyuNOg5am4FB7Tbq8",
+
+            authDomain: "attendance-system-e5cd6.firebaseapp.com",
+
+            databaseURL: "https://attendance-system-e5cd6-default-rtdb.firebaseio.com",
+
+            projectId: "attendance-system-e5cd6",
+
+            storageBucket: "attendance-system-e5cd6.firebasestorage.app",
+
+            messagingSenderId: "765950104489",
+
+            appId: "1:765950104489:web:3890e3c82f1de68a29aab8",
+
+            measurementId: "G-ZEEQWTG4R2"
+
+        };
+
+        firebase.initializeApp(firebaseConfig);
+
+        const db = firebase.database();
+
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
